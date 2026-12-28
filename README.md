@@ -1,11 +1,11 @@
 # 🏙️ MEGACITY LIFE
 
-**Version:** V.1.0.0
+**Version:** V.11.9.3
 
 <!-- WHATS-NEW:README:START -->
-## 🆕 What's New in V.1.0.0
+## 🆕 What's New in V.11.9.3
 
-- The very first release!
+- The first release on alanwang.info!
 - A giant 3D city with 428 buildings
 - 38 jobs, each with its own steps and mini-games
 - A story to follow: find Maya at the edge of the park
