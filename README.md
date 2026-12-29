@@ -1,14 +1,17 @@
 # 🏙️ MEGACITY LIFE
 
-**Version:** V.11.9.3
+**Version:** V.11.9.4
 
 <!-- WHATS-NEW:README:START -->
-## 🆕 What's New in V.11.9.3
+## 🆕 What's New in V.11.9.4
 
-- The first release on alanwang.info!
-- A giant 3D city with 428 buildings
-- 38 jobs, each with its own steps and mini-games
-- A story to follow: find Maya at the edge of the park
+- NEW!!! Save codes: take your city to another computer, or keep a backup
+- Copy your code or save it as a file, then load it any time
+- Find it on the title screen, or in Phone, then Settings
+
+### Earlier updates
+
+- **V.11.9.3:** The first release on alanwang.info, 428 buildings, 38 jobs, A story to follow
 
 _When you open it, a What's New pop-up shows this once per version. Add `?whatsnew` to the address to see it again._
 <!-- WHATS-NEW:README:END -->
@@ -92,6 +95,16 @@ Taking a car that isn't yours can bring the police. The stars at the top right s
 ## 💾 Saving
 
 The game saves by itself in your browser. You can also save from **Phone → Settings**. Click **Continue** on the title screen to keep playing.
+
+### Save codes
+
+A save code lets you move your city to another computer, or keep a backup.
+
+1. Click **Save codes** on the title screen, or go to **Phone → Settings → Save codes**.
+2. Click **Copy the code** or **Save it as a file**.
+3. On the other computer, open **Save codes**, paste the code (or open the file) and click **Load this code**.
+
+Loading a code replaces the life you have there, so copy that one first if you want to keep it.
 
 ## 📁 Files
 
